@@ -7,6 +7,17 @@ def buscar_por_sku(productos, sku):
             return p
     return None
 
+
+def eliminar_producto(productos):
+    sku = pedir_entero("Ingrese SKU a eliminar: ")
+    p = buscar_por_sku(productos, sku)
+    if p is None:
+        print("No existe un producto con ese SKU.")
+        return False
+    productos.remove(p)
+    print("Producto eliminado.")
+    return True
+
 def agregar_producto(productos):
     sku = 1
     for p in productos:
