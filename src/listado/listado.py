@@ -1,4 +1,4 @@
-from ..data.productos import productos
+from src.data.productos import productos
 
 def listar_todos(productos):
     if len(productos) == 0:
