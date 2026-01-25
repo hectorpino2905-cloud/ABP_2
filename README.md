@@ -44,6 +44,13 @@ Los campos utilizados son:
 - `stock`: cantidad disponible.
 
 ---
+## Decision de datos
+
+El sistema utiliza una **lista de diccionarios** por comodidas a la hora de diseñar siendo esta estructura sencilla de utilizar para modificar , eliminar y añadir nuevos productos 
+
+en el caso de la categoria se utiliza simplemente una **tupla** por que requiero e uso de datos que no sean posibles de cambiar , estos son "inmutables" , y tan solo se ocupan para validar el ingreso de un nuevo producto
+
+---
 ## Estructura del Proyecto
 ```
 
