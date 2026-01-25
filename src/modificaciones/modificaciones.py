@@ -1,4 +1,4 @@
-from verificaciones.verificaciones import pedir_texto, pedir_categoria, pedir_entero
+from src.verificaciones.verificaciones import pedir_texto, pedir_categoria, pedir_entero
 
 
 def buscar_por_sku(productos, sku):
